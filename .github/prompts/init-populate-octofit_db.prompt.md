@@ -22,11 +22,4 @@ description: 'Setup, configure, and populate the octofit_db database with test d
 8. Ensure a unique index on the `email` field for the user collection (e.g., `db.users.createIndex({ "email": 1 }, { unique: true })`).
 9. Populate the database with test data for all collections using the Django management command in `octofit-tracker/backend/octofit_tracker/management/commands/populate_db.py` 
   a. help message: 'Populate the octofit_db database with test data'.
-  b. Django ORM for data deletion and insertion
-  c. Make the sample data super heroes and use team marvel and team dc.
-10. Verify the database and collections were created and populated successfully using `mongosh`.
-11. List the collections in the `octofit_db` database and show sample documents from each.
-
-# Verification
-- After population, verify with `mongosh` that the `octofit_db` database contains the correct collections and test data.
-- Confirm Django REST API endpoints are available for all collections.
+  b. Django ORc
